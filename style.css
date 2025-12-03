@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap');
+
+/* ===== Variáveis e Configurações Base ===== */
+:root {
+    --primary-dark: #020617;   /* Slate 950 */
+    --primary-card: #0f172a;   /* Slate 900 */
+    --accent-color: #f97316;   /* Orange 500 */
+    --accent-hover: #ea580c;   /* Orange 600 */
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --border-color: rgba(255, 255, 255, 0.08);
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px; /* Compensa o header fixo */
+}
+
+body {
+    background-color: var(--primary-dark);
+    color: var(--text-main);
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.6;
+}
+
+/* Tipografia */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Scrollbar Customizada */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--primary-dark);
+}
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-color);
+}
+
+/* ===== Componentes de UI ===== */
+
+/* Glassmorphism Header */
+.glass-header {
+    background: rgba(2, 6, 23, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Botões */
+.btn-primary {
+    background: linear-gradient(135deg, var(--accent-color) 0%, var(--accent-hover) 100%);
+    color: white;
+    font-weight: 600;
+    padding: 0.875rem 2rem;
+    border-radius: 9999px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid transparent;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    box-shadow: 0 4px 6px -1px rgba(249, 115, 22, 0.2);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(249, 115, 22, 0.3);
+    filter: brightness(1.1);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.2);
+    color: var(--text-main);
+    padding: 0.875rem 2rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+    background: rgba(255,255,255,0.05);
+    border-color: white;
+}
+
+/* Cards */
+.card {
+    background-color: var(--primary-card);
+    border: 1px solid var(--border-color);
+    border-radius: 1.5rem;
+    padding: 2rem;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.2);
+}
+
+/* Brilho superior no card ao hover */
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.card:hover::before {
+    opacity: 1;
+}
+
+/* Card Popular */
+.card-popular {
+    background: linear-gradient(180deg, rgba(249, 115, 22, 0.05) 0%, var(--primary-card) 100%);
+    border: 1px solid var(--accent-color);
+    transform: scale(1.02);
+    z-index: 10;
+    box-shadow: 0 0 40px -10px rgba(249, 115, 22, 0.15);
+}
+
+.card-popular:hover {
+    transform: scale(1.04) translateY(-5px);
+    box-shadow: 0 0 50px -10px rgba(249, 115, 22, 0.25);
+}
+
+/* ===== Carrossel e Hero ===== */
+.hero-overlay {
+    background: linear-gradient(to right, rgba(2, 6, 23, 0.95) 0%, rgba(2, 6, 23, 0.8) 50%, rgba(2, 6, 23, 0.4) 100%);
+}
+
+/* CORREÇÃO DO CARROSSEL: Garante fundo sólido durante a transição */
+.swiper-slide {
+    background-color: var(--primary-dark);
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+}
+
+/* Tabs */
+.tab-btn {
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+.tab-btn:hover:not(.active) {
+    background: rgba(255,255,255,0.05);
+}
+.tab-btn.active {
+    background: rgba(249, 115, 22, 0.1);
+    color: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+/* Inputs */
+.input-premium {
+    background-color: #1e293b;
+    border: 1px solid var(--border-color);
+    color: white;
+    transition: all 0.3s ease;
+}
+.input-premium:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 2px rgba(249, 115, 22, 0.2);
+    outline: none;
+}
+
+/* Animações */
+.fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+.fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Helpers de Atraso */
+.delay-100 { transition-delay: 100ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-300 { transition-delay: 300ms; }
+
+/* Menu Mobile Animações */
+.mobile-menu-enter {
+    transform: translateY(-10px);
+    opacity: 0;
+    pointer-events: none;
+}
+.mobile-menu-active {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+}

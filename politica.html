@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade | Yes!fibra</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Poppins', 'sans-serif'] },
+                    colors: { accent: { 500: '#f97316', 600: '#ea580c' }, dark: { 900: '#020617', 800: '#0f172a' } }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-dark-900 text-slate-200 font-sans">
+
+    <header class="fixed w-full top-0 z-50 glass-header border-b border-white/5">
+        <div class="container mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <div class="flex items-center justify-center w-8 h-8 bg-accent-500/10 rounded-lg group-hover:bg-accent-500/20 transition-colors">
+                    <i data-lucide="wifi" class="w-5 h-5 text-accent-500"></i>
+                </div>
+                <span class="font-display text-xl font-bold text-white tracking-tight">Yes!<span class="text-accent-500">fibra</span></span>
+            </a>
+            <a href="index.html" class="flex items-center gap-2 text-sm font-medium text-slate-400 hover:text-white transition-colors">
+                <i data-lucide="arrow-left" class="w-4 h-4"></i> Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-24 relative">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-96 bg-green-500/5 blur-[100px] rounded-full pointer-events-none"></div>
+
+        <div class="container mx-auto px-6 max-w-4xl relative z-10">
+            <div class="mb-10 border-b border-white/10 pb-8">
+                <span class="text-accent-500 font-bold uppercase tracking-wider text-xs mb-2 block">LGPD e Segurança</span>
+                <h1 class="font-display text-3xl md:text-4xl font-bold text-white">Política de Privacidade</h1>
+            </div>
+
+            <article class="card bg-dark-800 p-8 md:p-12 rounded-2xl border border-white/5 shadow-2xl">
+                <div class="space-y-8 text-slate-300 leading-relaxed">
+                    
+                    <p class="text-lg">Sua privacidade é prioridade na Yes!fibra. Esta política descreve como tratamos seus dados em conformidade com a LGPD (Lei Geral de Proteção de Dados).</p>
+
+                    <div class="grid md:grid-cols-2 gap-6 my-8">
+                        <div class="bg-dark-900/50 p-6 rounded-xl border border-white/5">
+                            <i data-lucide="database" class="w-8 h-8 text-accent-500 mb-3"></i>
+                            <h3 class="text-white font-bold mb-2">Dados Coletados</h3>
+                            <p class="text-sm text-slate-400">Nome, CPF, endereço, telefone e dados de pagamento para processamento de faturas.</p>
+                        </div>
+                        <div class="bg-dark-900/50 p-6 rounded-xl border border-white/5">
+                            <i data-lucide="lock" class="w-8 h-8 text-accent-500 mb-3"></i>
+                            <h3 class="text-white font-bold mb-2">Segurança</h3>
+                            <p class="text-sm text-slate-400">Utilizamos criptografia e servidores seguros para proteger suas informações contra acessos não autorizados.</p>
+                        </div>
+                    </div>
+
+                    <h2 class="text-xl font-bold text-white mt-8 mb-4">Como usamos seus dados</h2>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-5 h-5 text-accent-500 mt-1 shrink-0"></i>
+                            <span>Para viabilizar a instalação e manutenção técnica;</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-5 h-5 text-accent-500 mt-1 shrink-0"></i>
+                            <span>Para emissão de notas fiscais e boletos bancários;</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-5 h-5 text-accent-500 mt-1 shrink-0"></i>
+                            <span>Para cumprir obrigações legais (Marco Civil da Internet).</span>
+                        </li>
+                    </ul>
+
+                    <h2 class="text-xl font-bold text-white mt-8 mb-4">Compartilhamento</h2>
+                    <p>Não vendemos seus dados. Compartilhamos apenas com parceiros essenciais (ex: sistema de emissão de boletos) sob estritos contratos de confidencialidade.</p>
+
+                    <h2 class="text-xl font-bold text-white mt-8 mb-4">Seus Direitos</h2>
+                    <p>Você pode solicitar a qualquer momento a visualização, correção ou exclusão (quando possível legalmente) dos seus dados entrando em contato com nosso DPO através do email: <strong>privacidade@yesfibra.com.br</strong>.</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="bg-dark-900 border-t border-white/5 py-8 text-center">
+        <p class="text-slate-500 text-sm">&copy; <span id="year"></span> Yes!fibra.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

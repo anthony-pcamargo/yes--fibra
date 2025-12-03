@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termos de Serviço | Yes!fibra</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Poppins', 'sans-serif'] },
+                    colors: { accent: { 500: '#f97316', 600: '#ea580c' }, dark: { 900: '#020617', 800: '#0f172a' } }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-dark-900 text-slate-200 font-sans">
+
+    <header class="fixed w-full top-0 z-50 glass-header border-b border-white/5">
+        <div class="container mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <div class="flex items-center justify-center w-8 h-8 bg-accent-500/10 rounded-lg group-hover:bg-accent-500/20 transition-colors">
+                    <i data-lucide="wifi" class="w-5 h-5 text-accent-500"></i>
+                </div>
+                <span class="font-display text-xl font-bold text-white tracking-tight">Yes!<span class="text-accent-500">fibra</span></span>
+            </a>
+            <a href="index.html" class="flex items-center gap-2 text-sm font-medium text-slate-400 hover:text-white transition-colors">
+                <i data-lucide="arrow-left" class="w-4 h-4"></i> Voltar
+            </a>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-24 relative">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-96 bg-blue-500/5 blur-[100px] rounded-full pointer-events-none"></div>
+
+        <div class="container mx-auto px-6 max-w-4xl relative z-10">
+            <div class="mb-10 border-b border-white/10 pb-8">
+                <span class="text-accent-500 font-bold uppercase tracking-wider text-xs mb-2 block">Regras de Utilização</span>
+                <h1 class="font-display text-3xl md:text-4xl font-bold text-white">Termos de Serviço</h1>
+            </div>
+
+            <article class="card bg-dark-800 p-8 md:p-12 rounded-2xl border border-white/5 shadow-2xl">
+                <div class="space-y-8 text-slate-300 leading-relaxed">
+                    
+                    <p>Bem-vindo à Yes!fibra. Estes Termos de Serviço regem o uso da nossa banda larga e serviços relacionados.</p>
+
+                    <section>
+                        <h2 class="text-xl font-bold text-white mb-3 flex items-center gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-accent-500"></i> 1. Aceitação
+                        </h2>
+                        <p>Ao utilizar nossos serviços, você declara ser maior de 18 anos e concordar com estes termos e com nossa Política de Privacidade.</p>
+                    </section>
+
+                    <section>
+                        <h2 class="text-xl font-bold text-white mb-3 flex items-center gap-2">
+                            <i data-lucide="zap" class="w-5 h-5 text-accent-500"></i> 2. Qualidade e Velocidade
+                        </h2>
+                        <p class="mb-2">A Yes!fibra se compromete a entregar a velocidade contratada via cabo de rede. No Wi-Fi, a velocidade pode variar devido a barreiras físicas e interferências.</p>
+                    </section>
+
+                    <section>
+                        <h2 class="text-xl font-bold text-white mb-3 flex items-center gap-2">
+                            <i data-lucide="shield-alert" class="w-5 h-5 text-accent-500"></i> 3. Uso Proibido
+                        </h2>
+                        <p class="mb-2">É estritamente proibido usar a conexão para:</p>
+                        <ul class="list-disc pl-6 space-y-2 text-slate-400">
+                            <li>Práticas ilegais, como ataques cibernéticos ou fraudes;</li>
+                            <li>Revenda do sinal de internet para vizinhos ou terceiros (compartilhamento ilegal);</li>
+                            <li>Envio de SPAM em massa.</li>
+                        </ul>
+                        <p class="mt-2 text-sm text-red-400">* A violação desta cláusula pode levar ao cancelamento imediato do serviço.</p>
+                    </section>
+
+                    <section>
+                        <h2 class="text-xl font-bold text-white mb-3 flex items-center gap-2">
+                            <i data-lucide="help-circle" class="w-5 h-5 text-accent-500"></i> 4. Suporte Técnico
+                        </h2>
+                        <p>Oferecemos suporte gratuito para problemas na nossa rede externa ou nos equipamentos em comodato. Problemas internos (vírus no PC, configuração de impressora, etc.) são de responsabilidade do usuário.</p>
+                    </section>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="bg-dark-900 border-t border-white/5 py-8 text-center">
+        <p class="text-slate-500 text-sm">&copy; <span id="year"></span> Yes!fibra.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
